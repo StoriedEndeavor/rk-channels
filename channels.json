@@ -1,0 +1,2429 @@
+{
+  "region": "Nizhny Novgorod, Russia • Boston/Salem, MA • Netherlands/Flanders",
+  "generated_at": 1796392141,
+  "roku_playback_defaults": {
+    "streamFormat": "hls",
+    "httpHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "Referer: https://www.geocam.ru/"
+    ]
+  },
+  "content": {
+    "russian": {
+      "language": "Russian",
+      "country": "Russia",
+      "tv_channels": [
+        {
+          "id": "nntv",
+          "name": "ННТВ (NNTV)",
+          "type": "tv",
+          "poster": "pkg:/images/channel_nntv.png",
+          "direct_hls_urls": [
+            "https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8"
+          ],
+          "web_source_url": "https://nntv.tv/online",
+          "player_iframe_url": "https://playercdn.cdnvideo.ru/aloha/players/nntv2_player_1.html",
+          "notes": "Public regional broadcaster; uses cdnvideo.ru (720p50 live HLS)."
+        },
+        {
+          "id": "volga_tv",
+          "name": "Волга (Volga TV)",
+          "type": "tv",
+          "poster": "pkg:/images/channel_volga.png",
+          "direct_hls_urls": [
+            "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8",
+            "http://volga-tv.ru:1935/live/live.stream_360p/playlist.m3u8"
+          ],
+          "web_source_url": "https://www.volga-tv.ru/live/",
+          "rutube_id": "bed2dcda74004e4e9a61966d2848c027",
+          "notes": "Private regional channel; primary live feed via Rutube Live API + 1080p CDNvideo fallback."
+        },
+        {
+          "id": "volga_24",
+          "name": "Волга 24 (Volga 24)",
+          "type": "tv",
+          "poster": "pkg:/images/channel_volga24.png",
+          "direct_hls_urls": [
+            "https://live-nntv2.cdnvideo.ru/nntv2/vremyan/playlist.m3u8"
+          ],
+          "web_source_url": "https://volga24.tv/live",
+          "player_iframe_url": "https://playercdn.cdnvideo.ru/aloha/players/nntv2_player_vremyan.html",
+          "notes": "24-hour regional news channel operated alongside NNTV and Volga TV."
+        },
+        {
+          "id": "nn_24_gtrk",
+          "name": "Нижний Новгород 24 (ГТРК Нижний Новгород)",
+          "type": "tv",
+          "poster": "pkg:/images/channel_nn24.png",
+          "direct_hls_urls": [
+            "https://live-vestinn.cdnvideo.ru/vestinn/nn24/playlist.m3u8",
+            "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
+            "https://live-vestinn.cdnvideo.ru/vestinn/r24nnov/playlist.m3u8",
+            "http://ls1.vestinn.ru/play/h/r24nnov/index.m3u8"
+          ],
+          "web_source_url": "https://vestinn.ru/online/nn24/",
+          "notes": "VGTRK regional feed; also syndicated via smotrim.ru."
+        }
+      ],
+      "webcams": [
+        {
+          "id": "novinki_resort",
+          "name": "Спортивная деревня «Новинки» (Oka River & Slopes)",
+          "type": "webcam",
+          "resolution": "1080p-1440p",
+          "poster": "pkg:/images/webcam_novinki.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:720896/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:851968/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1310720/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1048576/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:917504/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1114112/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Novinki Chairlift & Oka River (1080p)",
+            "Novinki Training Slope Top (1080p)",
+            "Novinki Training Slope Middle (1080p)",
+            "Novinki Equestrian Arena / Manezh (1080p + Audio)",
+            "Novinki Shvabra Lift Top / Shirokaya (1440p)",
+            "Novinki Shirokaya Slope #9 Bottom (1440p)",
+            "Novinki Football Pitch (1080p + Audio)"
+          ],
+          "web_source_urls": [
+            "https://novinki-nn.ru/centralnaya-trassa",
+            "https://www.geocam.ru/en/in/nizhgorod/"
+          ],
+          "notes": "Multiple static 24/7 cameras (Chairlift, Training Slope, Shirokaya Slope, Arena, Football Pitch). Press LEFT/RIGHT during playback to switch cameras!"
+        },
+        {
+          "id": "dodo_revolution_sq",
+          "name": "Dodo Pizza Kitchen (Revolution Sq. 7, Kanavinsky)",
+          "type": "webcam",
+          "resolution": "1080p",
+          "poster": "pkg:/images/webcam_dodo.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Dodo Pizza Kitchen Live (Revolution Sq. 7 - 1080p)"
+          ],
+          "web_source_urls": [
+            "https://www.geocam.ru/en/online/dodo-revolyutcii/",
+            "https://www.geocam.ru/en/in/nizhgorod/"
+          ],
+          "notes": "24/7 open kitchen HLS feed at Revolution Square 7 (Moskovsky Vokzal area); unblocked internationally."
+        },
+        {
+          "id": "nn_city_landmarks",
+          "name": "Nizhny Novgorod City Cams (Kremlin, Chkalov Stairs, Bolshaya Pokrovskaya)",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Nizhny Novgorod City Cam (Yunost / 720p Live)",
+            "Oka River Panorama (Novinki Chairlift 1080p)",
+            "Kanavinsky District / Revolution Sq. 7 (1080p)"
+          ],
+          "web_source_urls": [
+            "https://www.geocam.ru/en/in/nizhny-novgorod/"
+          ],
+          "notes": "Aggregator index wrapping underlying rtsp.me / ipeye.ru / ISP .m3u8 players."
+        },
+        {
+          "id": "borsky_bridge_cams",
+          "name": "Borsky Bridge Approaches (Akimova St. / Meshcherskoye Lake)",
+          "type": "webcam",
+          "resolution": "360p-720p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Borsky Bridge / Meshcherskoye Fallback City Cam"
+          ],
+          "web_source_urls": [
+            "https://www.geocam.ru/en/in/nizhgorod/2/",
+            "https://www.geocam.ru/en/online/borsky-bridge/"
+          ],
+          "notes": "Two real-time traffic/bridge entrance cameras (Akimova St. / Meshcherskoye Lake)."
+        },
+        {
+          "id": "bor_cable_car",
+          "name": "Nizhny Novgorod–Bor Cable Car (Волга)",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Volga / Oka River Cable Car & Lift View"
+          ],
+          "web_source_urls": [
+            "https://www.webcam-oko.ru/bor-kanatnaya-doroga-nizhegorodskaya-ob/",
+            "https://rtsp.ru/embed/kQRhaZN4/"
+          ],
+          "notes": "Overlooks the Bor side of the Volga cable car crossing (embeds rtsp.ru/embed/kQRhaZN4/)."
+        },
+        {
+          "id": "youwebcams_nn",
+          "name": "YouWebcams Nizhny Novgorod & Oblast Index",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:720896/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Nizhny Novgorod Oblast Panorama (1080p)",
+            "Nizhny Novgorod City Cam (720p)"
+          ],
+          "web_source_urls": [
+            "https://youwebcams.org/location/nizhnij-novgorod/",
+            "https://youwebcams.org/location/nizhegorodskaya-oblast/"
+          ],
+          "notes": "Indexes panoramic city, embankment, and Bor cable car streams."
+        },
+        {
+          "id": "webcam_oko_nn",
+          "name": "Webcam-Oko Nizhny Novgorod Directory",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1048576/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Kanavinsky / Revolution Sq. Live (1080p)",
+            "Oka River Valley / Shvabra Lift (1440p)"
+          ],
+          "web_source_urls": [
+            "https://www.webcam-oko.ru/kamery-nizhnego-novgoroda-onlayn-v-rea/"
+          ],
+          "notes": "Russian aggregator with real-time municipal and regional embeds."
+        },
+        {
+          "id": "scs_nn_cams",
+          "name": "SCS Nizhny Novgorod (Khabarskoe, Rodionova St, N-Radio)",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_novinki.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:851968/live_stream?op=GET&access_token=public&format=hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1114112/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Regional Ski Slopes / Oka Valley (1080p)",
+            "Regional Sports Pitch & Arena (1080p + Audio)"
+          ],
+          "web_source_urls": [
+            "https://webcam.scs.com.ua/en/europe/russia/nnovgorod/"
+          ],
+          "notes": "Includes Khabarskoe ski club, Rodionova St., Madagascar club, and N-Radio 99.5 FM."
+        },
+        {
+          "id": "video_nn_local",
+          "name": "Video-NN Local Cameras (TRK Nebo & Khabarskoe)",
+          "type": "webcam",
+          "resolution": "720p-1080p",
+          "poster": "pkg:/images/webcam_city.png",
+          "direct_hls_urls": [
+            "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1310720/live_stream?op=GET&access_token=public&format=hls"
+          ],
+          "stream_labels": [
+            "Nizhny Novgorod Local Sports & Indoor Arena (1080p)"
+          ],
+          "web_source_urls": [
+            "http://video-nn.ru/Kamery-Nizhnego-Novgoroda-onlayn.html"
+          ],
+          "notes": "Local Nizhny Novgorod camera index (TRK Nebo & Khabarskoe)."
+        }
+      ],
+      "us_webcams": [
+        {
+          "id": "boston_fish_pier",
+          "name": "Boston Harbor - Fish Pier (Save the Harbor)",
+          "city": "Boston, MA",
+          "type": "webcam",
+          "poster": "pkg:/images/webcam_us.png",
+          "web_source_url": "https://thebostonwebcam.com/fish-pier/",
+          "extraction_method": "direct_m3u8_regex",
+          "direct_hls_urls": [
+            "http://stream04.imagox.com:5080/AURORAlive/streams/407252546562384163125616.m3u8",
+            "https://thebostonwebcam.com/MoS/east1/Intraday_east.mp4",
+            "https://thebostonwebcam.com/MoS/east1/east.mp4"
+          ],
+          "stream_labels": [
+            "Boston Fish Pier Live HLS (stream04.imagox.com)",
+            "Boston East / Harbor Intraday Video (thebostonwebcam.com)",
+            "Boston East Full Day View (thebostonwebcam.com)"
+          ],
+          "yt_fallback_urls": [
+            "https://www.youtube.com/watch?v=BBlaNNmUJy8"
+          ],
+          "notes": "Direct HTML5 HLS player; reliable 24/7 waterfront feed + Museum of Science Boston East cameras."
+        },
+        {
+          "id": "massdot_boston_cams",
+          "name": "MassDOT Boston Traffic & Bridge Cams (Zakim / I-93)",
+          "city": "Boston, MA",
+          "type": "webcam",
+          "poster": "pkg:/images/webcam_us.png",
+          "web_source_url": "https://mass511.com/",
+          "extraction_method": "direct_m3u8_regex",
+          "direct_hls_urls": [
+            "https://thebostonwebcam.com/MoS/east1/Intraday_east.mp4"
+          ],
+          "stream_labels": [
+            "Boston Traffic & Green Line / City Corridor Live"
+          ],
+          "yt_fallback_urls": [
+            "https://www.youtube.com/watch?v=exkU6Rjn0vM",
+            "https://www.youtube.com/watch?v=wPCrbAjyl6U"
+          ],
+          "notes": "State DOT & Boston corridor live streams; no Referer lock or geo-block."
+        },
+        {
+          "id": "whdh_boston_skyline",
+          "name": "WHDH 7News Boston & North Shore Weather Cams",
+          "city": "Boston / Salem, MA",
+          "type": "webcam",
+          "poster": "pkg:/images/webcam_us.png",
+          "web_source_url": "https://whdh.com/weather-cams/",
+          "extraction_method": "direct_m3u8_regex",
+          "direct_hls_urls": [
+            "https://bcoveliveios-i.akamaihd.net/hls/live/246496/4744899807001/livestream/master.m3u8"
+          ],
+          "stream_labels": [
+            "WHDH 7News Akamai HLS Stream"
+          ],
+          "yt_fallback_urls": [
+            "https://www.youtube.com/watch?v=BBlaNNmUJy8",
+            "https://www.youtube.com/watch?v=wPCrbAjyl6U"
+          ],
+          "notes": "Akamai HLS & Boston Weather Cam streams covering Boston Harbor, Back Bay, and North Shore."
+        },
+        {
+          "id": "salem_harbor_cams",
+          "name": "Destination Salem Harbor & Downtown Cams",
+          "city": "Salem, MA",
+          "type": "webcam",
+          "poster": "pkg:/images/webcam_us.png",
+          "web_source_url": "https://www.salem.org/webcams/",
+          "extraction_method": "yt_dlp_or_m3u8",
+          "direct_hls_urls": [],
+          "stream_labels": [
+            "24/7 Cat's Eye View of Downtown Salem (Essex & Washington St)"
+          ],
+          "yt_fallback_urls": [
+            "https://www.youtube.com/watch?v=zdk4_XYehfg",
+            "https://www.youtube.com/@blackcatshopsalem/live"
+          ],
+          "notes": "Mix of HLS players and YouTube Live embeds (Black Cat Curiosity Shoppe Downtown Salem 24/7 Cam); uses yt-dlp in Tier A local resolver."
+        }
+      ]
+    },
+    "dutch_flemish": {
+      "language": "Dutch / Flemish",
+      "countries": [
+        "Netherlands",
+        "Belgium (Flanders)",
+        "West Flanders"
+      ],
+      "tv_channels": [
+        {
+          "id": "bvn_live",
+          "name": "BVN (Beste van Vlaanderen en Nederland)",
+          "region": "Nederland & Vlaanderen (International)",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.bvn.tv/bvnlive/",
+          "direct_hls_urls": [
+            "http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.m3u8"
+          ],
+          "stream_labels": [
+            "BVN RedBee Live CDN (576p HLS - Worldwide Unblocked)"
+          ],
+          "notes": "Primary international Dutch/Flemish public TV stream (NPO/VRT programs); unblocked worldwide."
+        },
+        {
+          "id": "at5_amsterdam",
+          "name": "AT5 & Salto Amsterdam (Noord-Holland)",
+          "region": "Amsterdam, Noord-Holland",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.at5.nl/",
+          "direct_hls_urls": [
+            "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+            "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8",
+            "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8"
+          ],
+          "stream_labels": [
+            "AT5 Amsterdam Live HD (Jetstream 1080p HLS)",
+            "Salto 1 Amsterdam (NLPO CloudFront 720p HLS)",
+            "Salto 2 Amsterdam (NLPO CloudFront 720p HLS)"
+          ],
+          "notes": "Amsterdam local public news and city television channels (AT5, Salto 1, Salto 2)."
+        },
+        {
+          "id": "nh_nieuws",
+          "name": "NH Nieuws (Noord-Holland)",
+          "region": "Noord-Holland",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.nhnieuws.nl/live",
+          "direct_hls_urls": [
+            "https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+            "https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+            "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8",
+            "https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8"
+          ],
+          "stream_labels": [
+            "NH Nieuws Live HD (Jetstream 1080p HLS)",
+            "NH Nieuws Mirror 2 (XLCDN Wowza HLS - Free-TV NL)",
+            "Haarlem105 TV (Noord-Holland 720p HLS)",
+            "Streekstad Centraal Alkmaar (1080p HLS)"
+          ],
+          "notes": "Regional public broadcaster for North Holland + Haarlem & Alkmaar feeds."
+        },
+        {
+          "id": "rtv_rijnmond",
+          "name": "RTV Rijnmond (Rotterdam & Zuid-Holland Zuid)",
+          "region": "Rotterdam / Rijnmond",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.rijnmond.nl/kijk-live",
+          "direct_hls_urls": [
+            "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8",
+            "https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8",
+            "https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "RTV Rijnmond CloudFront HD (1080p HLS)",
+            "Schie TV Schiedam (NLPO CloudFront HLS)",
+            "Lansingerland TV (720p HLS)"
+          ],
+          "notes": "Regional public broadcaster for Greater Rotterdam and South Holland South (1080p HLS)."
+        },
+        {
+          "id": "omroep_west",
+          "name": "Omroep West (Den Haag & Zuid-Holland Noord)",
+          "region": "Den Haag / Leiden / Westland",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.omroepwest.nl/tv",
+          "direct_hls_urls": [
+            "https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8",
+            "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
+            "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
+          ],
+          "stream_labels": [
+            "Omroep West CloudFront HD (1080p HLS - Free-TV NL)",
+            "WOS TV Westland (1080p HLS)",
+            "Sleutelstad TV Leiden (720p HLS)"
+          ],
+          "notes": "Regional public broadcaster for The Hague, Westland, and Leiden."
+        },
+        {
+          "id": "omroep_brabant",
+          "name": "Omroep Brabant (Noord-Brabant)",
+          "region": "Noord-Brabant",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.omroepbrabant.nl/tv",
+          "direct_hls_urls": [
+            "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8",
+            "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8",
+            "https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8",
+            "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+            "https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "Omroep Brabant TV HD (1080p HLS)",
+            "Omroep Brabant Visual Radio (1080p HLS)",
+            "Studio040 TV Eindhoven (720p HLS)",
+            "DTV Den Bosch (1080p HLS)",
+            "Omroep Tilburg TV (HLS)"
+          ],
+          "notes": "Regional public broadcaster for North Brabant + Eindhoven, Den Bosch & Tilburg feeds."
+        },
+        {
+          "id": "rtv_utrecht",
+          "name": "RTV Utrecht & UStad (Provincie Utrecht)",
+          "region": "Utrecht",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.rtvutrecht.nl/live",
+          "direct_hls_urls": [
+            "https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8",
+            "http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8",
+            "http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8",
+            "https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8"
+          ],
+          "stream_labels": [
+            "RTV Utrecht CloudFront HD (1080p HLS)",
+            "RTV Utrecht Direct Media Mirror (Free-TV NL)",
+            "UStad Utrecht City TV (1080p HLS)",
+            "RPL TV Woerden (720p HLS)"
+          ],
+          "notes": "Regional public broadcaster for the province and city of Utrecht (1080p HLS)."
+        },
+        {
+          "id": "omroep_gelderland",
+          "name": "Omroep Gelderland & RN7 (Gelderland)",
+          "region": "Gelderland",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.gld.nl/live-tv",
+          "direct_hls_urls": [
+            "https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8",
+            "https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8",
+            "https://stream.studiorhedenlive.nl/hlstv/stream.m3u8"
+          ],
+          "stream_labels": [
+            "Omroep Gelderland CloudFront HD (1080p HLS)",
+            "RN7 Regio Nijmegen (1080p HLS)",
+            "Studio Rheden (1080p HLS)"
+          ],
+          "notes": "Regional public broadcaster for Gelderland + Nijmegen & Rheden feeds."
+        },
+        {
+          "id": "omrop_fryslan_north",
+          "name": "Noord-Nederland: Omrop Fryslân, RTV Noord & RTV Drenthe",
+          "region": "Friesland / Groningen / Drenthe",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.omropfryslan.nl/live",
+          "direct_hls_urls": [
+            "https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8",
+            "https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8",
+            "https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8",
+            "https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8",
+            "https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8"
+          ],
+          "stream_labels": [
+            "Omrop Fryslân Live HD (CloudFront HLS - Free-TV NL)",
+            "RTV Noord Groningen Live (HLS - Free-TV NL)",
+            "RTV Drenthe Live (1080p HLS - Free-TV NL)",
+            "OOG TV Groningen (720p HLS)",
+            "Omroep Súdwest Friesland (720p HLS)"
+          ],
+          "notes": "Verified provincial broadcasters for Northern Netherlands (Friesland, Groningen, Drenthe)."
+        },
+        {
+          "id": "rtv_oost_flevoland",
+          "name": "Oost & Flevoland: RTV Oost, 1Twente & Omroep Flevoland",
+          "region": "Overijssel / Flevoland",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.rtvoost.nl/tv",
+          "direct_hls_urls": [
+            "https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8",
+            "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
+            "https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8",
+            "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8"
+          ],
+          "stream_labels": [
+            "RTV Oost Overijssel Live (720p HLS - Free-TV NL)",
+            "1Twente TV Enschede/Hengelo (1080p HLS)",
+            "Omroep Flevoland Live (CloudFront HLS - Free-TV NL)",
+            "1AlmereTV Flevoland (720p HLS)"
+          ],
+          "notes": "Verified provincial & city broadcasters for Overijssel, Twente, and Flevoland."
+        },
+        {
+          "id": "zeeland_limburg_south",
+          "name": "Zuid-Nederland: Omroep Zeeland & L1 Limburg",
+          "region": "Zeeland / Limburg",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.omroepzeeland.nl/tv",
+          "direct_hls_urls": [
+            "https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8",
+            "http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8",
+            "https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8",
+            "http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "Omroep Zeeland Live HD (1080p HLS - Free-TV NL)",
+            "L1 TV Limburg Live (CloudFront HLS - Free-TV NL)",
+            "Omroep Venlo Limburg (720p HLS)",
+            "TV Ellef Limburg (1080p HLS)"
+          ],
+          "notes": "Verified provincial & regional broadcasters for Zeeland and Limburg."
+        },
+        {
+          "id": "vlaanderen_flemish_tv",
+          "name": "Vlaanderen (Flemish): ATV Antwerpen, WTV & VRT Live",
+          "region": "Vlaanderen (Belgium - Dutch Language)",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://atv.be/",
+          "direct_hls_urls": [
+            "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8",
+            "https://wtvlive.b-cdn.net/playlist.m3u8",
+            "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8",
+            "https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8",
+            "https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8",
+            "https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8"
+          ],
+          "stream_labels": [
+            "ATV Antwerpen Regional TV (1080p HLS)",
+            "WTV West-Vlaanderen Regional TV (1080p HLS)",
+            "VRT Studio Brussel (StuBru 1080p Visual TV)",
+            "VRT Radio 1 Vlaanderen (720p Visual TV)",
+            "VRT Radio 2 Vlaanderen (720p Visual TV)",
+            "VRT Klara Vlaanderen (720p Visual TV)"
+          ],
+          "notes": "Verified Flemish (Dutch-language Belgium) regional television & VRT visual streams (excludes RTBF/French)."
+        },
+        {
+          "id": "nl_music_visual_radio",
+          "name": "NL Muziek & Visual Radio: XITE, TMF, Qmusic, 538 & Radio 10",
+          "region": "Nederland (Music & Entertainment)",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://xite.nl/",
+          "direct_hls_urls": [
+            "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8",
+            "https://xite-rakuten.amagi.tv/playlist.m3u8",
+            "https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8",
+            "https://stream.qmusic.nl/qmusic/videohls.m3u8",
+            "https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8",
+            "https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8"
+          ],
+          "stream_labels": [
+            "XITE Hits Music TV (1080p HLS)",
+            "XITE NL Music TV (720p HLS)",
+            "TMF Nederland (The Music Factory 1080p HLS)",
+            "Qmusic Nederland Visual TV (720p HLS)",
+            "Radio 10 Nederland Visual TV (720p HLS)",
+            "Radio 538 Nederland Visual TV (HLS)"
+          ],
+          "notes": "24/7 Dutch music television and live studio visual radio channels."
+        },
+        {
+          "id": "west_flanders_tv",
+          "name": "West-Vlaanderen: Focus TV (Bruges) & WTV (Kortrijk)",
+          "region": "West-Vlaanderen (Bruges, Coast, Kortrijk, Roeselare)",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://focus-wtv.be/tv-zone",
+          "direct_hls_urls": [
+            "https://focuslive.b-cdn.net/playlist.m3u8",
+            "https://wtvlive.b-cdn.net/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "Focus TV — Bruges & Belgian Coast (Official 24/7 HLS)",
+            "WTV — Kortrijk, Roeselare & Westhoek (Official 24/7 HLS)"
+          ],
+          "notes": "Official 24/7 North & South West Flanders regional TV streams (focus-wtv.be)."
+        },
+        {
+          "id": "robtv_leuven",
+          "name": "ROBtv (Leuven & Hageland Regional TV)",
+          "region": "Leuven & Vlaams-Brabant (Belgium)",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.robtv.be/",
+          "direct_hls_urls": [
+            "https://live.zendzend.com/mpegts/29375_395477/media_mpegts_0.m3u8"
+          ],
+          "stream_labels": [
+            "ROBtv Leuven & Hageland Live (ZendZend HLS)"
+          ],
+          "notes": "Sole licensed regional TV station for Leuven and Hageland (robtv.be)."
+        },
+        {
+          "id": "flanders_leuven_radio",
+          "name": "Live Radio: VRT Radio 2 West-Vlaanderen & Radio Scorpio (Leuven)",
+          "region": "West-Vlaanderen & Leuven (Audio Radio)",
+          "type": "radio",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.vrt.be/vrtmax/kanalen/radio2/",
+          "direct_hls_urls": [
+            "https://icecast.vrtcdn.be/ra2wvl-high.mp3",
+            "https://stream.radioscorpio.be/stream",
+            "http://mscp2.live-streams.nl:8200/radiosingjaal"
+          ],
+          "stream_labels": [
+            "VRT Radio 2 West-Vlaanderen (Official MP3 Audio)",
+            "Radio Scorpio 106 FM — Leuven Independent Radio (MP3 Audio)",
+            "Retro Radio Singjaal — Leuven Local Radio (Audio)"
+          ],
+          "notes": "Live audio radio streams playable via Roku Audio node. Press LEFT/RIGHT while listening to switch stations."
+        },
+        {
+          "id": "trends_z_kanaal_z",
+          "name": "Trends Z (formerly Kanaal Z)",
+          "region": "Belgium (National - Flemish)",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://trends.knack.be/kanaal-z/",
+          "extraction_method": "playwright_m3u8",
+          "direct_hls_urls": [
+            "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8"
+          ],
+          "stream_labels": [
+            "Trends Z / Kanaal Z Live HD (RMG CloudFront 1080p HLS)"
+          ],
+          "notes": "Belgian business & financial news; matches both 'Trends Z' and 'Kanaal Z' in M3U playlists (uses Playwright fallback if CloudFront returns 403)."
+        },
+        {
+          "id": "bruzz_tv_brussels",
+          "name": "BRUZZ TV (Brussels)",
+          "region": "Brussels-Capital Region, BE",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.bruzz.be/kijken",
+          "extraction_method": "playwright_m3u8",
+          "direct_hls_urls": [
+            "https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8",
+            "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+          ],
+          "stream_labels": [
+            "BRUZZ TV Brussels Live (Rambla 720p HLS)",
+            "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)"
+          ],
+          "notes": "24/7 Dutch-language Brussels public TV; uses Playwright token extraction on bruzz.be/kijken + BRUZZ Ice live fallback."
+        },
+        {
+          "id": "bruzz_ice_brussels",
+          "name": "BRUZZ Ice (Live Studio Video)",
+          "region": "Brussels-Capital Region, BE",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.bruzz.be/kijken",
+          "extraction_method": "playwright_m3u8",
+          "direct_hls_urls": [
+            "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+            "https://rrr.sz.xlcdn.com/?account=fmbrussel&file=BruzzIceVideo&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+            "https://i2.cdn.jetstre.am:8000/sz=fmbrussel=BruzzIcemp3"
+          ],
+          "stream_labels": [
+            "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)",
+            "BRUZZ Ice Live Studio Video Mirror 2 (XLCDN HLS)",
+            "BRUZZ Ice Live Radio Audio Only (MP3)"
+          ],
+          "notes": "Secondary live video stream on BRUZZ (live DJ sets/music studio) — verified HTTP 200 auto-refreshing Jetstream HLS + MP3 audio fallback."
+        },
+        {
+          "id": "nl_national_extra",
+          "name": "NL Nationaal: SBS6 Classics & Dance Television",
+          "region": "Nederland (National & Music)",
+          "type": "dutch_tv",
+          "poster": "pkg:/images/channel_nl.png",
+          "web_source_url": "https://www.kijk.nl/",
+          "direct_hls_urls": [
+            "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8",
+            "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+          ],
+          "stream_labels": [
+            "SBS6 Classics HD (Talpa 1080p HLS)",
+            "Dance Television Netherlands (1080p HLS)"
+          ],
+          "notes": "Verified national/thematic Dutch 1080p HLS feeds (SBS6 Classics & Dance Television)."
+        }
+      ],
+      "subdivisions": {
+        "netherlands": {
+          "country": "Netherlands",
+          "channels": [
+            {
+              "id": "at5_amsterdam",
+              "name": "AT5 & Salto Amsterdam (Noord-Holland)",
+              "region": "Amsterdam, Noord-Holland",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.at5.nl/",
+              "stream_labels": [
+                "AT5 Amsterdam Live HD (Jetstream 1080p HLS)",
+                "Salto 1 Amsterdam (NLPO CloudFront 720p HLS)",
+                "Salto 2 Amsterdam (NLPO CloudFront 720p HLS)"
+              ],
+              "notes": "Amsterdam local public news and city television channels (AT5, Salto 1, Salto 2).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "nh_nieuws",
+              "name": "NH Nieuws (Noord-Holland)",
+              "region": "Noord-Holland",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.nhnieuws.nl/live",
+              "stream_labels": [
+                "NH Nieuws Live HD (Jetstream 1080p HLS)",
+                "NH Nieuws Mirror 2 (XLCDN Wowza HLS - Free-TV NL)",
+                "Haarlem105 TV (Noord-Holland 720p HLS)",
+                "Streekstad Centraal Alkmaar (1080p HLS)"
+              ],
+              "notes": "Regional public broadcaster for North Holland + Haarlem & Alkmaar feeds.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "rtv_rijnmond",
+              "name": "RTV Rijnmond (Rotterdam & Zuid-Holland Zuid)",
+              "region": "Rotterdam / Rijnmond",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.rijnmond.nl/kijk-live",
+              "stream_labels": [
+                "RTV Rijnmond CloudFront HD (1080p HLS)",
+                "Schie TV Schiedam (NLPO CloudFront HLS)",
+                "Lansingerland TV (720p HLS)"
+              ],
+              "notes": "Regional public broadcaster for Greater Rotterdam and South Holland South (1080p HLS).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "omroep_brabant",
+              "name": "Omroep Brabant (Noord-Brabant)",
+              "region": "Noord-Brabant",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.omroepbrabant.nl/tv",
+              "stream_labels": [
+                "Omroep Brabant TV HD (1080p HLS)",
+                "Omroep Brabant Visual Radio (1080p HLS)",
+                "Studio040 TV Eindhoven (720p HLS)",
+                "DTV Den Bosch (1080p HLS)",
+                "Omroep Tilburg TV (HLS)"
+              ],
+              "notes": "Regional public broadcaster for North Brabant + Eindhoven, Den Bosch & Tilburg feeds.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+                },
+                {
+                  "label": "Stream 5",
+                  "url": "https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "rtv_utrecht",
+              "name": "RTV Utrecht & UStad (Provincie Utrecht)",
+              "region": "Utrecht",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.rtvutrecht.nl/live",
+              "stream_labels": [
+                "RTV Utrecht CloudFront HD (1080p HLS)",
+                "RTV Utrecht Direct Media Mirror (Free-TV NL)",
+                "UStad Utrecht City TV (1080p HLS)",
+                "RPL TV Woerden (720p HLS)"
+              ],
+              "notes": "Regional public broadcaster for the province and city of Utrecht (1080p HLS).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "omroep_gelderland",
+              "name": "Omroep Gelderland & RN7 (Gelderland)",
+              "region": "Gelderland",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.gld.nl/live-tv",
+              "stream_labels": [
+                "Omroep Gelderland CloudFront HD (1080p HLS)",
+                "RN7 Regio Nijmegen (1080p HLS)",
+                "Studio Rheden (1080p HLS)"
+              ],
+              "notes": "Regional public broadcaster for Gelderland + Nijmegen & Rheden feeds.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://stream.studiorhedenlive.nl/hlstv/stream.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "omrop_fryslan_north",
+              "name": "Noord-Nederland: Omrop Fryslân, RTV Noord & RTV Drenthe",
+              "region": "Friesland / Groningen / Drenthe",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.omropfryslan.nl/live",
+              "stream_labels": [
+                "Omrop Fryslân Live HD (CloudFront HLS - Free-TV NL)",
+                "RTV Noord Groningen Live (HLS - Free-TV NL)",
+                "RTV Drenthe Live (1080p HLS - Free-TV NL)",
+                "OOG TV Groningen (720p HLS)",
+                "Omroep Súdwest Friesland (720p HLS)"
+              ],
+              "notes": "Verified provincial broadcasters for Northern Netherlands (Friesland, Groningen, Drenthe).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8"
+                },
+                {
+                  "label": "Stream 5",
+                  "url": "https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "rtv_oost_flevoland",
+              "name": "Oost & Flevoland: RTV Oost, 1Twente & Omroep Flevoland",
+              "region": "Overijssel / Flevoland",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.rtvoost.nl/tv",
+              "stream_labels": [
+                "RTV Oost Overijssel Live (720p HLS - Free-TV NL)",
+                "1Twente TV Enschede/Hengelo (1080p HLS)",
+                "Omroep Flevoland Live (CloudFront HLS - Free-TV NL)",
+                "1AlmereTV Flevoland (720p HLS)"
+              ],
+              "notes": "Verified provincial & city broadcasters for Overijssel, Twente, and Flevoland.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "zeeland_limburg_south",
+              "name": "Zuid-Nederland: Omroep Zeeland & L1 Limburg",
+              "region": "Zeeland / Limburg",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.omroepzeeland.nl/tv",
+              "stream_labels": [
+                "Omroep Zeeland Live HD (1080p HLS - Free-TV NL)",
+                "L1 TV Limburg Live (CloudFront HLS - Free-TV NL)",
+                "Omroep Venlo Limburg (720p HLS)",
+                "TV Ellef Limburg (1080p HLS)"
+              ],
+              "notes": "Verified provincial & regional broadcasters for Zeeland and Limburg.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "nl_music_visual_radio",
+              "name": "NL Muziek & Visual Radio: XITE, TMF, Qmusic, 538 & Radio 10",
+              "region": "Nederland (Music & Entertainment)",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://xite.nl/",
+              "stream_labels": [
+                "XITE Hits Music TV (1080p HLS)",
+                "XITE NL Music TV (720p HLS)",
+                "TMF Nederland (The Music Factory 1080p HLS)",
+                "Qmusic Nederland Visual TV (720p HLS)",
+                "Radio 10 Nederland Visual TV (720p HLS)",
+                "Radio 538 Nederland Visual TV (HLS)"
+              ],
+              "notes": "24/7 Dutch music television and live studio visual radio channels.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://xite-rakuten.amagi.tv/playlist.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8"
+                },
+                {
+                  "label": "Stream 4",
+                  "url": "https://stream.qmusic.nl/qmusic/videohls.m3u8"
+                },
+                {
+                  "label": "Stream 5",
+                  "url": "https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8"
+                },
+                {
+                  "label": "Stream 6",
+                  "url": "https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "robtv_leuven",
+              "name": "ROBtv (Leuven & Hageland Regional TV)",
+              "region": "Leuven & Vlaams-Brabant (Belgium)",
+              "type": "dutch_tv",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.robtv.be/",
+              "stream_labels": [
+                "ROBtv Leuven & Hageland Live (ZendZend HLS)"
+              ],
+              "notes": "Sole licensed regional TV station for Leuven and Hageland (robtv.be).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://live.zendzend.com/mpegts/29375_395477/media_mpegts_0.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "trends_z_kanaal_z",
+              "name": "Trends Z (formerly Kanaal Z)",
+              "region": "Belgium (National - Flemish)",
+              "type": "dutch_tv",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://trends.knack.be/kanaal-z/",
+              "extraction_method": "playwright_m3u8",
+              "stream_labels": [
+                "Trends Z / Kanaal Z Live HD (RMG CloudFront 1080p HLS)"
+              ],
+              "notes": "Belgian business & financial news; matches both 'Trends Z' and 'Kanaal Z' in M3U playlists (uses Playwright fallback if CloudFront returns 403).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8"
+                }
+              ]
+            },
+            {
+              "id": "bruzz_tv_brussels",
+              "name": "BRUZZ TV (Brussels)",
+              "region": "Brussels-Capital Region, BE",
+              "type": "dutch_tv",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.bruzz.be/kijken",
+              "extraction_method": "playwright_m3u8",
+              "stream_labels": [
+                "BRUZZ TV Brussels Live (Rambla 720p HLS)",
+                "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)"
+              ],
+              "notes": "24/7 Dutch-language Brussels public TV; uses Playwright token extraction on bruzz.be/kijken + BRUZZ Ice live fallback.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+                }
+              ]
+            },
+            {
+              "id": "bruzz_ice_brussels",
+              "name": "BRUZZ Ice (Live Studio Video)",
+              "region": "Brussels-Capital Region, BE",
+              "type": "dutch_tv",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.bruzz.be/kijken",
+              "extraction_method": "playwright_m3u8",
+              "stream_labels": [
+                "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)",
+                "BRUZZ Ice Live Studio Video Mirror 2 (XLCDN HLS)",
+                "BRUZZ Ice Live Radio Audio Only (MP3)"
+              ],
+              "notes": "Secondary live video stream on BRUZZ (live DJ sets/music studio) — verified HTTP 200 auto-refreshing Jetstream HLS + MP3 audio fallback.",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://rrr.sz.xlcdn.com/?account=fmbrussel&file=BruzzIceVideo&type=live&service=wowza&protocol=https&output=playlist.m3u8"
+                },
+                {
+                  "label": "Stream 3",
+                  "url": "https://i2.cdn.jetstre.am:8000/sz=fmbrussel=BruzzIcemp3"
+                }
+              ]
+            },
+            {
+              "id": "nl_national_extra",
+              "name": "NL Nationaal: SBS6 Classics & Dance Television",
+              "region": "Nederland (National & Music)",
+              "type": "dutch_tv",
+              "poster": "pkg:/images/channel_nl.png",
+              "web_source_url": "https://www.kijk.nl/",
+              "stream_labels": [
+                "SBS6 Classics HD (Talpa 1080p HLS)",
+                "Dance Television Netherlands (1080p HLS)"
+              ],
+              "notes": "Verified national/thematic Dutch 1080p HLS feeds (SBS6 Classics & Dance Television).",
+              "streams": [
+                {
+                  "label": "Stream 1",
+                  "url": "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8"
+                },
+                {
+                  "label": "Stream 2",
+                  "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+                }
+              ]
+            }
+          ]
+        },
+        "belgium_flanders": {
+          "country": "Belgium (Flanders)",
+          "regions": {
+            "west_flanders": {
+              "region": "West Flanders (West-Vlaanderen)",
+              "cities": [
+                "Bruges",
+                "Kortrijk",
+                "Roeselare"
+              ],
+              "channels": [
+                {
+                  "id": "omroep_west",
+                  "name": "Omroep West (Den Haag & Zuid-Holland Noord)",
+                  "region": "Den Haag / Leiden / Westland",
+                  "poster": "pkg:/images/channel_nl.png",
+                  "web_source_url": "https://www.omroepwest.nl/tv",
+                  "stream_labels": [
+                    "Omroep West CloudFront HD (1080p HLS - Free-TV NL)",
+                    "WOS TV Westland (1080p HLS)",
+                    "Sleutelstad TV Leiden (720p HLS)"
+                  ],
+                  "notes": "Regional public broadcaster for The Hague, Westland, and Leiden.",
+                  "streams": [
+                    {
+                      "label": "Stream 1",
+                      "url": "https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8"
+                    },
+                    {
+                      "label": "Stream 2",
+                      "url": "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8"
+                    },
+                    {
+                      "label": "Stream 3",
+                      "url": "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
+                    }
+                  ]
+                },
+                {
+                  "id": "west_flanders_tv",
+                  "name": "West-Vlaanderen: Focus TV (Bruges) & WTV (Kortrijk)",
+                  "region": "West-Vlaanderen (Bruges, Coast, Kortrijk, Roeselare)",
+                  "type": "dutch_tv",
+                  "poster": "pkg:/images/channel_nl.png",
+                  "web_source_url": "https://focus-wtv.be/tv-zone",
+                  "stream_labels": [
+                    "Focus TV — Bruges & Belgian Coast (Official 24/7 HLS)",
+                    "WTV — Kortrijk, Roeselare & Westhoek (Official 24/7 HLS)"
+                  ],
+                  "notes": "Official 24/7 North & South West Flanders regional TV streams (focus-wtv.be).",
+                  "streams": [
+                    {
+                      "label": "Stream 1",
+                      "url": "https://focuslive.b-cdn.net/playlist.m3u8"
+                    },
+                    {
+                      "label": "Stream 2",
+                      "url": "https://wtvlive.b-cdn.net/playlist.m3u8"
+                    }
+                  ]
+                }
+              ]
+            },
+            "antwerp": {
+              "region": "Antwerp (Antwerpen)",
+              "channels": [
+                {
+                  "id": "vlaanderen_flemish_tv",
+                  "name": "Vlaanderen (Flemish): ATV Antwerpen, WTV & VRT Live",
+                  "region": "Vlaanderen (Belgium - Dutch Language)",
+                  "poster": "pkg:/images/channel_nl.png",
+                  "web_source_url": "https://atv.be/",
+                  "stream_labels": [
+                    "ATV Antwerpen Regional TV (1080p HLS)",
+                    "WTV West-Vlaanderen Regional TV (1080p HLS)",
+                    "VRT Studio Brussel (StuBru 1080p Visual TV)",
+                    "VRT Radio 1 Vlaanderen (720p Visual TV)",
+                    "VRT Radio 2 Vlaanderen (720p Visual TV)",
+                    "VRT Klara Vlaanderen (720p Visual TV)"
+                  ],
+                  "notes": "Verified Flemish (Dutch-language Belgium) regional television & VRT visual streams (excludes RTBF/French).",
+                  "streams": [
+                    {
+                      "label": "Stream 1",
+                      "url": "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8"
+                    },
+                    {
+                      "label": "Stream 2",
+                      "url": "https://wtvlive.b-cdn.net/playlist.m3u8"
+                    },
+                    {
+                      "label": "Stream 3",
+                      "url": "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8"
+                    },
+                    {
+                      "label": "Stream 4",
+                      "url": "https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8"
+                    },
+                    {
+                      "label": "Stream 5",
+                      "url": "https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8"
+                    },
+                    {
+                      "label": "Stream 6",
+                      "url": "https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8"
+                    }
+                  ]
+                }
+              ]
+            },
+            "other": {
+              "region": "Other Flanders",
+              "channels": [
+                {
+                  "id": "bvn_live",
+                  "name": "BVN (Beste van Vlaanderen en Nederland)",
+                  "region": "Nederland & Vlaanderen (International)",
+                  "poster": "pkg:/images/channel_nl.png",
+                  "web_source_url": "https://www.bvn.tv/bvnlive/",
+                  "stream_labels": [
+                    "BVN RedBee Live CDN (576p HLS - Worldwide Unblocked)"
+                  ],
+                  "notes": "Primary international Dutch/Flemish public TV stream (NPO/VRT programs); unblocked worldwide.",
+                  "streams": [
+                    {
+                      "label": "Stream 1",
+                      "url": "http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.m3u8"
+                    }
+                  ]
+                },
+                {
+                  "id": "flanders_leuven_radio",
+                  "name": "Live Radio: VRT Radio 2 West-Vlaanderen & Radio Scorpio (Leuven)",
+                  "region": "West-Vlaanderen & Leuven (Audio Radio)",
+                  "type": "radio",
+                  "poster": "pkg:/images/channel_nl.png",
+                  "web_source_url": "https://www.vrt.be/vrtmax/kanalen/radio2/",
+                  "stream_labels": [
+                    "VRT Radio 2 West-Vlaanderen (Official MP3 Audio)",
+                    "Radio Scorpio 106 FM — Leuven Independent Radio (MP3 Audio)",
+                    "Retro Radio Singjaal — Leuven Local Radio (Audio)"
+                  ],
+                  "notes": "Live audio radio streams playable via Roku Audio node. Press LEFT/RIGHT while listening to switch stations.",
+                  "streams": [
+                    {
+                      "label": "Stream 1",
+                      "url": "https://icecast.vrtcdn.be/ra2wvl-high.mp3"
+                    },
+                    {
+                      "label": "Stream 2",
+                      "url": "https://stream.radioscorpio.be/stream"
+                    },
+                    {
+                      "label": "Stream 3",
+                      "url": "http://mscp2.live-streams.nl:8200/radiosingjaal"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "french": {
+      "language": "French",
+      "country": "Belgium (Wallonia) / France",
+      "tv_channels": [
+        {
+          "id": "france24_fr",
+          "name": "France 24 (Français)",
+          "region": "France (International News)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.france24.com/fr/direct",
+          "direct_hls_urls": [
+            "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+          ],
+          "stream_labels": [
+            "France 24 Français Official Akamai HD (1080p HLS)"
+          ],
+          "notes": "24/7 international French news broadcast from Paris; unblocked worldwide."
+        },
+        {
+          "id": "franceinfo_fr",
+          "name": "franceinfo:",
+          "region": "France (Public Continuous News)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.francetvinfo.fr/en-direct/tv.html",
+          "direct_hls_urls": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "franceinfo: Live HD (720p HLS)"
+          ],
+          "notes": "French public continuous news channel (France Télévisions / Radio France)."
+        },
+        {
+          "id": "bfm_tv_fr",
+          "name": "BFM TV & BFM2",
+          "region": "France (Rolling News)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.bfmtv.com/en-direct/",
+          "direct_hls_urls": [
+            "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+            "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+            "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8"
+          ],
+          "stream_labels": [
+            "BFM TV Live HD (Redge 1080p HLS)",
+            "BFM TV Official SFR CDN Mirror (HLS)",
+            "BFM2 Live HD (CloudFront 1080p HLS)"
+          ],
+          "notes": "Leading French rolling news network (BFM TV + BFM2 live feeds)."
+        },
+        {
+          "id": "euronews_fr",
+          "name": "Euronews Français",
+          "region": "Europe (French Language)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://fr.euronews.com/live",
+          "direct_hls_urls": [
+            "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "Euronews Français Live HD (Wurl 720p HLS)"
+          ],
+          "notes": "24/7 pan-European news broadcast in French."
+        },
+        {
+          "id": "tv5monde_fr",
+          "name": "TV5Monde (FBS / Europe)",
+          "region": "Francophonie (FR / BE / CH / MC)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.tv5monde.com/",
+          "direct_hls_urls": [
+            "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "TV5Monde France-Belgique-Suisse-Monaco (720p HLS)"
+          ],
+          "notes": "International Francophone public television network."
+        },
+        {
+          "id": "lcp_fr",
+          "name": "LCP — Assemblée Nationale",
+          "region": "France (Parliament & Public Affairs)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://lcp.fr/direct",
+          "direct_hls_urls": [
+            "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "LCP Assemblée Nationale Live (720p HLS)"
+          ],
+          "notes": "French National Assembly public affairs & documentary channel."
+        },
+        {
+          "id": "arte_fr",
+          "name": "Arte (Français)",
+          "region": "France / Europe (Culture & Docs)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.arte.tv/fr/direct/",
+          "direct_hls_urls": [
+            "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
+          ],
+          "stream_labels": [
+            "Arte Français Akamai Live (EU / VPN)"
+          ],
+          "notes": "Franco-German public culture & documentary network (some programs EU geo-restricted)."
+        },
+        {
+          "id": "20minutes_tv_fr",
+          "name": "20 Minutes TV (Île-de-France)",
+          "region": "Paris / Île-de-France",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.20minutestv.fr/",
+          "direct_hls_urls": [
+            "https://live-20minutestv.digiteka.com/1961167769/index.m3u8"
+          ],
+          "stream_labels": [
+            "20 Minutes TV Live (Digiteka 1080p HLS)"
+          ],
+          "notes": "Paris & Île-de-France local news and talk television."
+        },
+        {
+          "id": "figaro_tv_paris",
+          "name": "Le Figaro TV Île-de-France (Paris)",
+          "region": "Paris / Île-de-France (TNT Ch. 34)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://video.lefigaro.fr/",
+          "direct_hls_urls": [
+            "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8"
+          ],
+          "stream_labels": [
+            "Le Figaro TV Île-de-France Live (Freecaster 1080p HLS)"
+          ],
+          "notes": "Paris & Île-de-France local news, culture, and talk channel (TNT 34)."
+        },
+        {
+          "id": "paris_premiere_fr",
+          "name": "Paris Première",
+          "region": "Paris / France (Culture & Talk)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.6play.fr/paris-premiere",
+          "direct_hls_urls": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "Paris Première Live HD (720p HLS)"
+          ],
+          "notes": "Parisian culture, theater, cinema, and talk television."
+        },
+        {
+          "id": "fr_national_tf1_m6",
+          "name": "France National: TF1, France 3, M6 & W9",
+          "region": "France (National Generalist)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.tf1.fr/",
+          "direct_hls_urls": [
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+            "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+            "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+          ],
+          "stream_labels": [
+            "TF1 Live HD (1080p HLS)",
+            "France 3 Live HD (1080p HLS)",
+            "M6 Live HD (1080p HLS)",
+            "W9 Live HD (1080p HLS)"
+          ],
+          "notes": "Major national French channels (TF1, France 3, M6, W9) — press LEFT/RIGHT to pick channel or * to favorite an individual stream."
+        },
+        {
+          "id": "cnews_rmc_fr",
+          "name": "CNews, RMC Découverte & RMC Story",
+          "region": "France (News & Documentaries)",
+          "type": "french_tv",
+          "poster": "pkg:/images/channel_fr.png",
+          "web_source_url": "https://www.cnews.fr/le-direct",
+          "direct_hls_urls": [
+            "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
+            "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+            "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8"
+          ],
+          "stream_labels": [
+            "CNews Live HD (1080p HLS)",
+            "RMC Découverte HD (CloudFront 1080p HLS)",
+            "RMC Story HD (CloudFront 1080p HLS)"
+          ],
+          "notes": "French rolling news (CNews) and factual/documentary channels (RMC Découverte & RMC Story)."
+        }
+      ]
+    }
+  },
+  "tv_channels": [
+    {
+      "id": "nntv",
+      "name": "ННТВ (NNTV)",
+      "type": "tv",
+      "poster": "pkg:/images/channel_nntv.png",
+      "direct_hls_urls": [
+        "https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8"
+      ],
+      "web_source_url": "https://nntv.tv/online",
+      "player_iframe_url": "https://playercdn.cdnvideo.ru/aloha/players/nntv2_player_1.html",
+      "notes": "Public regional broadcaster; uses cdnvideo.ru (720p50 live HLS)."
+    },
+    {
+      "id": "volga_tv",
+      "name": "Волга (Volga TV)",
+      "type": "tv",
+      "poster": "pkg:/images/channel_volga.png",
+      "direct_hls_urls": [
+        "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8",
+        "http://volga-tv.ru:1935/live/live.stream_360p/playlist.m3u8"
+      ],
+      "web_source_url": "https://www.volga-tv.ru/live/",
+      "rutube_id": "bed2dcda74004e4e9a61966d2848c027",
+      "notes": "Private regional channel; primary live feed via Rutube Live API + 1080p CDNvideo fallback."
+    },
+    {
+      "id": "volga_24",
+      "name": "Волга 24 (Volga 24)",
+      "type": "tv",
+      "poster": "pkg:/images/channel_volga24.png",
+      "direct_hls_urls": [
+        "https://live-nntv2.cdnvideo.ru/nntv2/vremyan/playlist.m3u8"
+      ],
+      "web_source_url": "https://volga24.tv/live",
+      "player_iframe_url": "https://playercdn.cdnvideo.ru/aloha/players/nntv2_player_vremyan.html",
+      "notes": "24-hour regional news channel operated alongside NNTV and Volga TV."
+    },
+    {
+      "id": "nn_24_gtrk",
+      "name": "Нижний Новгород 24 (ГТРК Нижний Новгород)",
+      "type": "tv",
+      "poster": "pkg:/images/channel_nn24.png",
+      "direct_hls_urls": [
+        "https://live-vestinn.cdnvideo.ru/vestinn/nn24/playlist.m3u8",
+        "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8",
+        "https://live-vestinn.cdnvideo.ru/vestinn/r24nnov/playlist.m3u8",
+        "http://ls1.vestinn.ru/play/h/r24nnov/index.m3u8"
+      ],
+      "web_source_url": "https://vestinn.ru/online/nn24/",
+      "notes": "VGTRK regional feed; also syndicated via smotrim.ru."
+    }
+  ],
+  "webcams": [
+    {
+      "id": "novinki_resort",
+      "name": "Спортивная деревня «Новинки» (Oka River & Slopes)",
+      "type": "webcam",
+      "resolution": "1080p-1440p",
+      "poster": "pkg:/images/webcam_novinki.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:720896/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:851968/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1310720/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1048576/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:917504/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1114112/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Novinki Chairlift & Oka River (1080p)",
+        "Novinki Training Slope Top (1080p)",
+        "Novinki Training Slope Middle (1080p)",
+        "Novinki Equestrian Arena / Manezh (1080p + Audio)",
+        "Novinki Shvabra Lift Top / Shirokaya (1440p)",
+        "Novinki Shirokaya Slope #9 Bottom (1440p)",
+        "Novinki Football Pitch (1080p + Audio)"
+      ],
+      "web_source_urls": [
+        "https://novinki-nn.ru/centralnaya-trassa",
+        "https://www.geocam.ru/en/in/nizhgorod/"
+      ],
+      "notes": "Multiple static 24/7 cameras (Chairlift, Training Slope, Shirokaya Slope, Arena, Football Pitch). Press LEFT/RIGHT during playback to switch cameras!"
+    },
+    {
+      "id": "dodo_revolution_sq",
+      "name": "Dodo Pizza Kitchen (Revolution Sq. 7, Kanavinsky)",
+      "type": "webcam",
+      "resolution": "1080p",
+      "poster": "pkg:/images/webcam_dodo.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Dodo Pizza Kitchen Live (Revolution Sq. 7 - 1080p)"
+      ],
+      "web_source_urls": [
+        "https://www.geocam.ru/en/online/dodo-revolyutcii/",
+        "https://www.geocam.ru/en/in/nizhgorod/"
+      ],
+      "notes": "24/7 open kitchen HLS feed at Revolution Square 7 (Moskovsky Vokzal area); unblocked internationally."
+    },
+    {
+      "id": "nn_city_landmarks",
+      "name": "Nizhny Novgorod City Cams (Kremlin, Chkalov Stairs, Bolshaya Pokrovskaya)",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Nizhny Novgorod City Cam (Yunost / 720p Live)",
+        "Oka River Panorama (Novinki Chairlift 1080p)",
+        "Kanavinsky District / Revolution Sq. 7 (1080p)"
+      ],
+      "web_source_urls": [
+        "https://www.geocam.ru/en/in/nizhny-novgorod/"
+      ],
+      "notes": "Aggregator index wrapping underlying rtsp.me / ipeye.ru / ISP .m3u8 players."
+    },
+    {
+      "id": "borsky_bridge_cams",
+      "name": "Borsky Bridge Approaches (Akimova St. / Meshcherskoye Lake)",
+      "type": "webcam",
+      "resolution": "360p-720p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Borsky Bridge / Meshcherskoye Fallback City Cam"
+      ],
+      "web_source_urls": [
+        "https://www.geocam.ru/en/in/nizhgorod/2/",
+        "https://www.geocam.ru/en/online/borsky-bridge/"
+      ],
+      "notes": "Two real-time traffic/bridge entrance cameras (Akimova St. / Meshcherskoye Lake)."
+    },
+    {
+      "id": "bor_cable_car",
+      "name": "Nizhny Novgorod–Bor Cable Car (Волга)",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:786432/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Volga / Oka River Cable Car & Lift View"
+      ],
+      "web_source_urls": [
+        "https://www.webcam-oko.ru/bor-kanatnaya-doroga-nizhegorodskaya-ob/",
+        "https://rtsp.ru/embed/kQRhaZN4/"
+      ],
+      "notes": "Overlooks the Bor side of the Volga cable car crossing (embeds rtsp.ru/embed/kQRhaZN4/)."
+    },
+    {
+      "id": "youwebcams_nn",
+      "name": "YouWebcams Nizhny Novgorod & Oblast Index",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:720896/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-ihdCnObHQHAVtJwXErcX3c:0/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Nizhny Novgorod Oblast Panorama (1080p)",
+        "Nizhny Novgorod City Cam (720p)"
+      ],
+      "web_source_urls": [
+        "https://youwebcams.org/location/nizhnij-novgorod/",
+        "https://youwebcams.org/location/nizhegorodskaya-oblast/"
+      ],
+      "notes": "Indexes panoramic city, embankment, and Bor cable car streams."
+    },
+    {
+      "id": "webcam_oko_nn",
+      "name": "Webcam-Oko Nizhny Novgorod Directory",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-dl7Hr2D9ryiC8XcrnoT9Hi:65536/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1048576/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Kanavinsky / Revolution Sq. Live (1080p)",
+        "Oka River Valley / Shvabra Lift (1440p)"
+      ],
+      "web_source_urls": [
+        "https://www.webcam-oko.ru/kamery-nizhnego-novgoroda-onlayn-v-rea/"
+      ],
+      "notes": "Russian aggregator with real-time municipal and regional embeds."
+    },
+    {
+      "id": "scs_nn_cams",
+      "name": "SCS Nizhny Novgorod (Khabarskoe, Rodionova St, N-Radio)",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_novinki.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:851968/live_stream?op=GET&access_token=public&format=hls",
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1114112/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Regional Ski Slopes / Oka Valley (1080p)",
+        "Regional Sports Pitch & Arena (1080p + Audio)"
+      ],
+      "web_source_urls": [
+        "https://webcam.scs.com.ua/en/europe/russia/nnovgorod/"
+      ],
+      "notes": "Includes Khabarskoe ski club, Rodionova St., Madagascar club, and N-Radio 99.5 FM."
+    },
+    {
+      "id": "video_nn_local",
+      "name": "Video-NN Local Cameras (TRK Nebo & Khabarskoe)",
+      "type": "webcam",
+      "resolution": "720p-1080p",
+      "poster": "pkg:/images/webcam_city.png",
+      "direct_hls_urls": [
+        "https://openapi-alpha.ivideon.com/cameras/100-4lsqkGYBHrin12Sp6S483d:1310720/live_stream?op=GET&access_token=public&format=hls"
+      ],
+      "stream_labels": [
+        "Nizhny Novgorod Local Sports & Indoor Arena (1080p)"
+      ],
+      "web_source_urls": [
+        "http://video-nn.ru/Kamery-Nizhnego-Novgoroda-onlayn.html"
+      ],
+      "notes": "Local Nizhny Novgorod camera index (TRK Nebo & Khabarskoe)."
+    }
+  ],
+  "generation_method": "Built from feeds_config.json with language + country organization",
+  "us_webcams": [
+    {
+      "id": "boston_fish_pier",
+      "name": "Boston Harbor - Fish Pier (Save the Harbor)",
+      "city": "Boston, MA",
+      "type": "webcam",
+      "poster": "pkg:/images/webcam_us.png",
+      "web_source_url": "https://thebostonwebcam.com/fish-pier/",
+      "extraction_method": "direct_m3u8_regex",
+      "direct_hls_urls": [
+        "http://stream04.imagox.com:5080/AURORAlive/streams/407252546562384163125616.m3u8",
+        "https://thebostonwebcam.com/MoS/east1/Intraday_east.mp4",
+        "https://thebostonwebcam.com/MoS/east1/east.mp4"
+      ],
+      "stream_labels": [
+        "Boston Fish Pier Live HLS (stream04.imagox.com)",
+        "Boston East / Harbor Intraday Video (thebostonwebcam.com)",
+        "Boston East Full Day View (thebostonwebcam.com)"
+      ],
+      "yt_fallback_urls": [
+        "https://www.youtube.com/watch?v=BBlaNNmUJy8"
+      ],
+      "notes": "Direct HTML5 HLS player; reliable 24/7 waterfront feed + Museum of Science Boston East cameras."
+    },
+    {
+      "id": "massdot_boston_cams",
+      "name": "MassDOT Boston Traffic & Bridge Cams (Zakim / I-93)",
+      "city": "Boston, MA",
+      "type": "webcam",
+      "poster": "pkg:/images/webcam_us.png",
+      "web_source_url": "https://mass511.com/",
+      "extraction_method": "direct_m3u8_regex",
+      "direct_hls_urls": [
+        "https://thebostonwebcam.com/MoS/east1/Intraday_east.mp4"
+      ],
+      "stream_labels": [
+        "Boston Traffic & Green Line / City Corridor Live"
+      ],
+      "yt_fallback_urls": [
+        "https://www.youtube.com/watch?v=exkU6Rjn0vM",
+        "https://www.youtube.com/watch?v=wPCrbAjyl6U"
+      ],
+      "notes": "State DOT & Boston corridor live streams; no Referer lock or geo-block."
+    },
+    {
+      "id": "whdh_boston_skyline",
+      "name": "WHDH 7News Boston & North Shore Weather Cams",
+      "city": "Boston / Salem, MA",
+      "type": "webcam",
+      "poster": "pkg:/images/webcam_us.png",
+      "web_source_url": "https://whdh.com/weather-cams/",
+      "extraction_method": "direct_m3u8_regex",
+      "direct_hls_urls": [
+        "https://bcoveliveios-i.akamaihd.net/hls/live/246496/4744899807001/livestream/master.m3u8"
+      ],
+      "stream_labels": [
+        "WHDH 7News Akamai HLS Stream"
+      ],
+      "yt_fallback_urls": [
+        "https://www.youtube.com/watch?v=BBlaNNmUJy8",
+        "https://www.youtube.com/watch?v=wPCrbAjyl6U"
+      ],
+      "notes": "Akamai HLS & Boston Weather Cam streams covering Boston Harbor, Back Bay, and North Shore."
+    },
+    {
+      "id": "salem_harbor_cams",
+      "name": "Destination Salem Harbor & Downtown Cams",
+      "city": "Salem, MA",
+      "type": "webcam",
+      "poster": "pkg:/images/webcam_us.png",
+      "web_source_url": "https://www.salem.org/webcams/",
+      "extraction_method": "yt_dlp_or_m3u8",
+      "direct_hls_urls": [],
+      "stream_labels": [
+        "24/7 Cat's Eye View of Downtown Salem (Essex & Washington St)"
+      ],
+      "yt_fallback_urls": [
+        "https://www.youtube.com/watch?v=zdk4_XYehfg",
+        "https://www.youtube.com/@blackcatshopsalem/live"
+      ],
+      "notes": "Mix of HLS players and YouTube Live embeds (Black Cat Curiosity Shoppe Downtown Salem 24/7 Cam); uses yt-dlp in Tier A local resolver."
+    }
+  ],
+  "dutch_tv_channels": [
+    {
+      "id": "bvn_live",
+      "name": "BVN (Beste van Vlaanderen en Nederland)",
+      "region": "Nederland & Vlaanderen (International)",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.bvn.tv/bvnlive/",
+      "direct_hls_urls": [
+        "http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.m3u8"
+      ],
+      "stream_labels": [
+        "BVN RedBee Live CDN (576p HLS - Worldwide Unblocked)"
+      ],
+      "notes": "Primary international Dutch/Flemish public TV stream (NPO/VRT programs); unblocked worldwide."
+    },
+    {
+      "id": "at5_amsterdam",
+      "name": "AT5 & Salto Amsterdam (Noord-Holland)",
+      "region": "Amsterdam, Noord-Holland",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.at5.nl/",
+      "direct_hls_urls": [
+        "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+        "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8",
+        "https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8"
+      ],
+      "stream_labels": [
+        "AT5 Amsterdam Live HD (Jetstream 1080p HLS)",
+        "Salto 1 Amsterdam (NLPO CloudFront 720p HLS)",
+        "Salto 2 Amsterdam (NLPO CloudFront 720p HLS)"
+      ],
+      "notes": "Amsterdam local public news and city television channels (AT5, Salto 1, Salto 2)."
+    },
+    {
+      "id": "nh_nieuws",
+      "name": "NH Nieuws (Noord-Holland)",
+      "region": "Noord-Holland",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.nhnieuws.nl/live",
+      "direct_hls_urls": [
+        "https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+        "https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+        "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8",
+        "https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8"
+      ],
+      "stream_labels": [
+        "NH Nieuws Live HD (Jetstream 1080p HLS)",
+        "NH Nieuws Mirror 2 (XLCDN Wowza HLS - Free-TV NL)",
+        "Haarlem105 TV (Noord-Holland 720p HLS)",
+        "Streekstad Centraal Alkmaar (1080p HLS)"
+      ],
+      "notes": "Regional public broadcaster for North Holland + Haarlem & Alkmaar feeds."
+    },
+    {
+      "id": "rtv_rijnmond",
+      "name": "RTV Rijnmond (Rotterdam & Zuid-Holland Zuid)",
+      "region": "Rotterdam / Rijnmond",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.rijnmond.nl/kijk-live",
+      "direct_hls_urls": [
+        "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8",
+        "https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8",
+        "https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "RTV Rijnmond CloudFront HD (1080p HLS)",
+        "Schie TV Schiedam (NLPO CloudFront HLS)",
+        "Lansingerland TV (720p HLS)"
+      ],
+      "notes": "Regional public broadcaster for Greater Rotterdam and South Holland South (1080p HLS)."
+    },
+    {
+      "id": "omroep_west",
+      "name": "Omroep West (Den Haag & Zuid-Holland Noord)",
+      "region": "Den Haag / Leiden / Westland",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.omroepwest.nl/tv",
+      "direct_hls_urls": [
+        "https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8",
+        "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
+        "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
+      ],
+      "stream_labels": [
+        "Omroep West CloudFront HD (1080p HLS - Free-TV NL)",
+        "WOS TV Westland (1080p HLS)",
+        "Sleutelstad TV Leiden (720p HLS)"
+      ],
+      "notes": "Regional public broadcaster for The Hague, Westland, and Leiden."
+    },
+    {
+      "id": "omroep_brabant",
+      "name": "Omroep Brabant (Noord-Brabant)",
+      "region": "Noord-Brabant",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.omroepbrabant.nl/tv",
+      "direct_hls_urls": [
+        "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8",
+        "https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8",
+        "https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8",
+        "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+        "https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "Omroep Brabant TV HD (1080p HLS)",
+        "Omroep Brabant Visual Radio (1080p HLS)",
+        "Studio040 TV Eindhoven (720p HLS)",
+        "DTV Den Bosch (1080p HLS)",
+        "Omroep Tilburg TV (HLS)"
+      ],
+      "notes": "Regional public broadcaster for North Brabant + Eindhoven, Den Bosch & Tilburg feeds."
+    },
+    {
+      "id": "rtv_utrecht",
+      "name": "RTV Utrecht & UStad (Provincie Utrecht)",
+      "region": "Utrecht",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.rtvutrecht.nl/live",
+      "direct_hls_urls": [
+        "https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8",
+        "http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8",
+        "http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8",
+        "https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8"
+      ],
+      "stream_labels": [
+        "RTV Utrecht CloudFront HD (1080p HLS)",
+        "RTV Utrecht Direct Media Mirror (Free-TV NL)",
+        "UStad Utrecht City TV (1080p HLS)",
+        "RPL TV Woerden (720p HLS)"
+      ],
+      "notes": "Regional public broadcaster for the province and city of Utrecht (1080p HLS)."
+    },
+    {
+      "id": "omroep_gelderland",
+      "name": "Omroep Gelderland & RN7 (Gelderland)",
+      "region": "Gelderland",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.gld.nl/live-tv",
+      "direct_hls_urls": [
+        "https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8",
+        "https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8",
+        "https://stream.studiorhedenlive.nl/hlstv/stream.m3u8"
+      ],
+      "stream_labels": [
+        "Omroep Gelderland CloudFront HD (1080p HLS)",
+        "RN7 Regio Nijmegen (1080p HLS)",
+        "Studio Rheden (1080p HLS)"
+      ],
+      "notes": "Regional public broadcaster for Gelderland + Nijmegen & Rheden feeds."
+    },
+    {
+      "id": "omrop_fryslan_north",
+      "name": "Noord-Nederland: Omrop Fryslân, RTV Noord & RTV Drenthe",
+      "region": "Friesland / Groningen / Drenthe",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.omropfryslan.nl/live",
+      "direct_hls_urls": [
+        "https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8",
+        "https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8",
+        "https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8",
+        "https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8",
+        "https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8"
+      ],
+      "stream_labels": [
+        "Omrop Fryslân Live HD (CloudFront HLS - Free-TV NL)",
+        "RTV Noord Groningen Live (HLS - Free-TV NL)",
+        "RTV Drenthe Live (1080p HLS - Free-TV NL)",
+        "OOG TV Groningen (720p HLS)",
+        "Omroep Súdwest Friesland (720p HLS)"
+      ],
+      "notes": "Verified provincial broadcasters for Northern Netherlands (Friesland, Groningen, Drenthe)."
+    },
+    {
+      "id": "rtv_oost_flevoland",
+      "name": "Oost & Flevoland: RTV Oost, 1Twente & Omroep Flevoland",
+      "region": "Overijssel / Flevoland",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.rtvoost.nl/tv",
+      "direct_hls_urls": [
+        "https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8",
+        "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8",
+        "https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8",
+        "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8"
+      ],
+      "stream_labels": [
+        "RTV Oost Overijssel Live (720p HLS - Free-TV NL)",
+        "1Twente TV Enschede/Hengelo (1080p HLS)",
+        "Omroep Flevoland Live (CloudFront HLS - Free-TV NL)",
+        "1AlmereTV Flevoland (720p HLS)"
+      ],
+      "notes": "Verified provincial & city broadcasters for Overijssel, Twente, and Flevoland."
+    },
+    {
+      "id": "zeeland_limburg_south",
+      "name": "Zuid-Nederland: Omroep Zeeland & L1 Limburg",
+      "region": "Zeeland / Limburg",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.omroepzeeland.nl/tv",
+      "direct_hls_urls": [
+        "https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8",
+        "http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8",
+        "https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8",
+        "http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "Omroep Zeeland Live HD (1080p HLS - Free-TV NL)",
+        "L1 TV Limburg Live (CloudFront HLS - Free-TV NL)",
+        "Omroep Venlo Limburg (720p HLS)",
+        "TV Ellef Limburg (1080p HLS)"
+      ],
+      "notes": "Verified provincial & regional broadcasters for Zeeland and Limburg."
+    },
+    {
+      "id": "vlaanderen_flemish_tv",
+      "name": "Vlaanderen (Flemish): ATV Antwerpen, WTV & VRT Live",
+      "region": "Vlaanderen (Belgium - Dutch Language)",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://atv.be/",
+      "direct_hls_urls": [
+        "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8",
+        "https://wtvlive.b-cdn.net/playlist.m3u8",
+        "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8",
+        "https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8",
+        "https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8",
+        "https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8"
+      ],
+      "stream_labels": [
+        "ATV Antwerpen Regional TV (1080p HLS)",
+        "WTV West-Vlaanderen Regional TV (1080p HLS)",
+        "VRT Studio Brussel (StuBru 1080p Visual TV)",
+        "VRT Radio 1 Vlaanderen (720p Visual TV)",
+        "VRT Radio 2 Vlaanderen (720p Visual TV)",
+        "VRT Klara Vlaanderen (720p Visual TV)"
+      ],
+      "notes": "Verified Flemish (Dutch-language Belgium) regional television & VRT visual streams (excludes RTBF/French)."
+    },
+    {
+      "id": "nl_music_visual_radio",
+      "name": "NL Muziek & Visual Radio: XITE, TMF, Qmusic, 538 & Radio 10",
+      "region": "Nederland (Music & Entertainment)",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://xite.nl/",
+      "direct_hls_urls": [
+        "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8",
+        "https://xite-rakuten.amagi.tv/playlist.m3u8",
+        "https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8",
+        "https://stream.qmusic.nl/qmusic/videohls.m3u8",
+        "https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8",
+        "https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8"
+      ],
+      "stream_labels": [
+        "XITE Hits Music TV (1080p HLS)",
+        "XITE NL Music TV (720p HLS)",
+        "TMF Nederland (The Music Factory 1080p HLS)",
+        "Qmusic Nederland Visual TV (720p HLS)",
+        "Radio 10 Nederland Visual TV (720p HLS)",
+        "Radio 538 Nederland Visual TV (HLS)"
+      ],
+      "notes": "24/7 Dutch music television and live studio visual radio channels."
+    },
+    {
+      "id": "west_flanders_tv",
+      "name": "West-Vlaanderen: Focus TV (Bruges) & WTV (Kortrijk)",
+      "region": "West-Vlaanderen (Bruges, Coast, Kortrijk, Roeselare)",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://focus-wtv.be/tv-zone",
+      "direct_hls_urls": [
+        "https://focuslive.b-cdn.net/playlist.m3u8",
+        "https://wtvlive.b-cdn.net/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "Focus TV — Bruges & Belgian Coast (Official 24/7 HLS)",
+        "WTV — Kortrijk, Roeselare & Westhoek (Official 24/7 HLS)"
+      ],
+      "notes": "Official 24/7 North & South West Flanders regional TV streams (focus-wtv.be)."
+    },
+    {
+      "id": "robtv_leuven",
+      "name": "ROBtv (Leuven & Hageland Regional TV)",
+      "region": "Leuven & Vlaams-Brabant (Belgium)",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.robtv.be/",
+      "direct_hls_urls": [
+        "https://live.zendzend.com/mpegts/29375_395477/media_mpegts_0.m3u8"
+      ],
+      "stream_labels": [
+        "ROBtv Leuven & Hageland Live (ZendZend HLS)"
+      ],
+      "notes": "Sole licensed regional TV station for Leuven and Hageland (robtv.be)."
+    },
+    {
+      "id": "flanders_leuven_radio",
+      "name": "Live Radio: VRT Radio 2 West-Vlaanderen & Radio Scorpio (Leuven)",
+      "region": "West-Vlaanderen & Leuven (Audio Radio)",
+      "type": "radio",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.vrt.be/vrtmax/kanalen/radio2/",
+      "direct_hls_urls": [
+        "https://icecast.vrtcdn.be/ra2wvl-high.mp3",
+        "https://stream.radioscorpio.be/stream",
+        "http://mscp2.live-streams.nl:8200/radiosingjaal"
+      ],
+      "stream_labels": [
+        "VRT Radio 2 West-Vlaanderen (Official MP3 Audio)",
+        "Radio Scorpio 106 FM — Leuven Independent Radio (MP3 Audio)",
+        "Retro Radio Singjaal — Leuven Local Radio (Audio)"
+      ],
+      "notes": "Live audio radio streams playable via Roku Audio node. Press LEFT/RIGHT while listening to switch stations."
+    },
+    {
+      "id": "trends_z_kanaal_z",
+      "name": "Trends Z (formerly Kanaal Z)",
+      "region": "Belgium (National - Flemish)",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://trends.knack.be/kanaal-z/",
+      "extraction_method": "playwright_m3u8",
+      "direct_hls_urls": [
+        "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8"
+      ],
+      "stream_labels": [
+        "Trends Z / Kanaal Z Live HD (RMG CloudFront 1080p HLS)"
+      ],
+      "notes": "Belgian business & financial news; matches both 'Trends Z' and 'Kanaal Z' in M3U playlists (uses Playwright fallback if CloudFront returns 403)."
+    },
+    {
+      "id": "bruzz_tv_brussels",
+      "name": "BRUZZ TV (Brussels)",
+      "region": "Brussels-Capital Region, BE",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.bruzz.be/kijken",
+      "extraction_method": "playwright_m3u8",
+      "direct_hls_urls": [
+        "https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8",
+        "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+      ],
+      "stream_labels": [
+        "BRUZZ TV Brussels Live (Rambla 720p HLS)",
+        "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)"
+      ],
+      "notes": "24/7 Dutch-language Brussels public TV; uses Playwright token extraction on bruzz.be/kijken + BRUZZ Ice live fallback."
+    },
+    {
+      "id": "bruzz_ice_brussels",
+      "name": "BRUZZ Ice (Live Studio Video)",
+      "region": "Brussels-Capital Region, BE",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.bruzz.be/kijken",
+      "extraction_method": "playwright_m3u8",
+      "direct_hls_urls": [
+        "https://takeoff.jetstre.am/?account=fmbrussel&file=BruzzIceVideo&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+        "https://rrr.sz.xlcdn.com/?account=fmbrussel&file=BruzzIceVideo&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+        "https://i2.cdn.jetstre.am:8000/sz=fmbrussel=BruzzIcemp3"
+      ],
+      "stream_labels": [
+        "BRUZZ Ice Live Studio Video (Jetstream Auto-Token HLS)",
+        "BRUZZ Ice Live Studio Video Mirror 2 (XLCDN HLS)",
+        "BRUZZ Ice Live Radio Audio Only (MP3)"
+      ],
+      "notes": "Secondary live video stream on BRUZZ (live DJ sets/music studio) — verified HTTP 200 auto-refreshing Jetstream HLS + MP3 audio fallback."
+    },
+    {
+      "id": "nl_national_extra",
+      "name": "NL Nationaal: SBS6 Classics & Dance Television",
+      "region": "Nederland (National & Music)",
+      "type": "dutch_tv",
+      "poster": "pkg:/images/channel_nl.png",
+      "web_source_url": "https://www.kijk.nl/",
+      "direct_hls_urls": [
+        "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8",
+        "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+      ],
+      "stream_labels": [
+        "SBS6 Classics HD (Talpa 1080p HLS)",
+        "Dance Television Netherlands (1080p HLS)"
+      ],
+      "notes": "Verified national/thematic Dutch 1080p HLS feeds (SBS6 Classics & Dance Television)."
+    }
+  ],
+  "french_tv_channels": [
+    {
+      "id": "france24_fr",
+      "name": "France 24 (Français)",
+      "region": "France (International News)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.france24.com/fr/direct",
+      "direct_hls_urls": [
+        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+      ],
+      "stream_labels": [
+        "France 24 Français Official Akamai HD (1080p HLS)"
+      ],
+      "notes": "24/7 international French news broadcast from Paris; unblocked worldwide."
+    },
+    {
+      "id": "franceinfo_fr",
+      "name": "franceinfo:",
+      "region": "France (Public Continuous News)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.francetvinfo.fr/en-direct/tv.html",
+      "direct_hls_urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "franceinfo: Live HD (720p HLS)"
+      ],
+      "notes": "French public continuous news channel (France Télévisions / Radio France)."
+    },
+    {
+      "id": "bfm_tv_fr",
+      "name": "BFM TV & BFM2",
+      "region": "France (Rolling News)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.bfmtv.com/en-direct/",
+      "direct_hls_urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+        "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8"
+      ],
+      "stream_labels": [
+        "BFM TV Live HD (Redge 1080p HLS)",
+        "BFM TV Official SFR CDN Mirror (HLS)",
+        "BFM2 Live HD (CloudFront 1080p HLS)"
+      ],
+      "notes": "Leading French rolling news network (BFM TV + BFM2 live feeds)."
+    },
+    {
+      "id": "euronews_fr",
+      "name": "Euronews Français",
+      "region": "Europe (French Language)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://fr.euronews.com/live",
+      "direct_hls_urls": [
+        "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "Euronews Français Live HD (Wurl 720p HLS)"
+      ],
+      "notes": "24/7 pan-European news broadcast in French."
+    },
+    {
+      "id": "tv5monde_fr",
+      "name": "TV5Monde (FBS / Europe)",
+      "region": "Francophonie (FR / BE / CH / MC)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.tv5monde.com/",
+      "direct_hls_urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "TV5Monde France-Belgique-Suisse-Monaco (720p HLS)"
+      ],
+      "notes": "International Francophone public television network."
+    },
+    {
+      "id": "lcp_fr",
+      "name": "LCP — Assemblée Nationale",
+      "region": "France (Parliament & Public Affairs)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://lcp.fr/direct",
+      "direct_hls_urls": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "LCP Assemblée Nationale Live (720p HLS)"
+      ],
+      "notes": "French National Assembly public affairs & documentary channel."
+    },
+    {
+      "id": "arte_fr",
+      "name": "Arte (Français)",
+      "region": "France / Europe (Culture & Docs)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.arte.tv/fr/direct/",
+      "direct_hls_urls": [
+        "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
+      ],
+      "stream_labels": [
+        "Arte Français Akamai Live (EU / VPN)"
+      ],
+      "notes": "Franco-German public culture & documentary network (some programs EU geo-restricted)."
+    },
+    {
+      "id": "20minutes_tv_fr",
+      "name": "20 Minutes TV (Île-de-France)",
+      "region": "Paris / Île-de-France",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.20minutestv.fr/",
+      "direct_hls_urls": [
+        "https://live-20minutestv.digiteka.com/1961167769/index.m3u8"
+      ],
+      "stream_labels": [
+        "20 Minutes TV Live (Digiteka 1080p HLS)"
+      ],
+      "notes": "Paris & Île-de-France local news and talk television."
+    },
+    {
+      "id": "figaro_tv_paris",
+      "name": "Le Figaro TV Île-de-France (Paris)",
+      "region": "Paris / Île-de-France (TNT Ch. 34)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://video.lefigaro.fr/",
+      "direct_hls_urls": [
+        "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8"
+      ],
+      "stream_labels": [
+        "Le Figaro TV Île-de-France Live (Freecaster 1080p HLS)"
+      ],
+      "notes": "Paris & Île-de-France local news, culture, and talk channel (TNT 34)."
+    },
+    {
+      "id": "paris_premiere_fr",
+      "name": "Paris Première",
+      "region": "Paris / France (Culture & Talk)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.6play.fr/paris-premiere",
+      "direct_hls_urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "Paris Première Live HD (720p HLS)"
+      ],
+      "notes": "Parisian culture, theater, cinema, and talk television."
+    },
+    {
+      "id": "fr_national_tf1_m6",
+      "name": "France National: TF1, France 3, M6 & W9",
+      "region": "France (National Generalist)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.tf1.fr/",
+      "direct_hls_urls": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+      ],
+      "stream_labels": [
+        "TF1 Live HD (1080p HLS)",
+        "France 3 Live HD (1080p HLS)",
+        "M6 Live HD (1080p HLS)",
+        "W9 Live HD (1080p HLS)"
+      ],
+      "notes": "Major national French channels (TF1, France 3, M6, W9) — press LEFT/RIGHT to pick channel or * to favorite an individual stream."
+    },
+    {
+      "id": "cnews_rmc_fr",
+      "name": "CNews, RMC Découverte & RMC Story",
+      "region": "France (News & Documentaries)",
+      "type": "french_tv",
+      "poster": "pkg:/images/channel_fr.png",
+      "web_source_url": "https://www.cnews.fr/le-direct",
+      "direct_hls_urls": [
+        "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
+        "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+        "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8"
+      ],
+      "stream_labels": [
+        "CNews Live HD (1080p HLS)",
+        "RMC Découverte HD (CloudFront 1080p HLS)",
+        "RMC Story HD (CloudFront 1080p HLS)"
+      ],
+      "notes": "French rolling news (CNews) and factual/documentary channels (RMC Découverte & RMC Story)."
+    }
+  ]
+}
